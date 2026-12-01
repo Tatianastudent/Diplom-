@@ -64,6 +64,22 @@ class YougileApi:
             json=body,
             headers=self.headers,
         )
+    def delete_project(
+        self, project_id: str
+    ) -> requests.Response:
+        """
+        Удаляет проект.
+
+        :param project_id: идентификатор проекта
+        :return: объект ответа requests
+        """
+        body = {"deleted": True}
+
+        return requests.put(
+            f"{self.base_url}/projects/{project_id}",
+            json=body,
+            headers=self.headers,
+        )
 
     # ---------- Boards ----------
 
