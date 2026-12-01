@@ -32,7 +32,7 @@ def project_id(api: YougileApi) -> Generator[str, None, None]:
 
     yield new_id
 
-    api.update_project(new_id, title="Diploma test project (archived)")
+    api.delete_project(new_id)
 
 
 @pytest.fixture
