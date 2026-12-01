@@ -34,7 +34,7 @@ def test_create_project_negative_no_title(api: YougileApi) -> None:
 @allure.story("Получение проекта")
 @allure.title("Успешное получение проекта по id")
 def test_get_project_positive(
-    api: YougileApi, project_id: str 
+    api: YougileApi, project_id: str
 ) -> None:
     with allure.step("Запросить проект по id"):
         resp = api.get_project(project_id)
