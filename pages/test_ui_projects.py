@@ -109,3 +109,4 @@ def test_add_multiple_tasks_positive(
         tasks = projects_page.get_task_titles()
         assert first_task in tasks
         assert second_task in tasks
+        
