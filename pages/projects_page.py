@@ -147,3 +147,4 @@ class ProjectsPage:
         )
         elements = self.driver.find_elements(*self.TASK_CARD_TITLES)
         return [el.text for el in elements]
+        
