@@ -57,7 +57,6 @@ def driver() -> Generator[WebDriver, None, None]:
     options = webdriver.ChromeOptions()
     options.add_argument("--start-maximized")
     chrome_driver = webdriver.Chrome(options=options)
-    chrome_driver.implicitly_wait(5)
 
     yield chrome_driver
 
