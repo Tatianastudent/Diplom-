@@ -64,6 +64,7 @@ class YougileApi:
             json=body,
             headers=self.headers,
         )
+        
     def delete_project(
         self, project_id: str
     ) -> requests.Response:
