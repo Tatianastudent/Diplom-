@@ -10,9 +10,9 @@ if not TOKEN:
     raise ValueError("Проверьте ваш .env файл.")
 
 EMAIL = os.getenv("EMAIL")
-if not TOKEN:
+if not EMAIL:
     raise ValueError("Проверьте ваш .env файл.")
 
 PASSWORD = os.getenv("PASSWORD")
-if not TOKEN:
+if not PASSWORD:
     raise ValueError("Проверьте ваш .env файл.")
