@@ -53,3 +53,4 @@ def test_get_task_positive(
     with allure.step("Проверить статус-код и название задачи"):
         assert resp.status_code == 200
         assert resp.json()["title"] == "Task to fetch"
+        
