@@ -52,3 +52,4 @@ class LoginPage:
         self.wait.until(
             EC.element_to_be_clickable(self.LOGIN_BUTTON)
         ).click()
+        
